@@ -1,0 +1,1266 @@
+{
+  "model_version": "logistic-direction-v2-expanded-features",
+  "symbol": "BTCUSDT",
+  "interval": "5m",
+  "candle_count": 17280,
+  "labelled_sample_count": 17246,
+  "train_sample_count": 13796,
+  "test_sample_count": 3450,
+  "test_accuracy": 0.5211594202898551,
+  "test_balanced_accuracy": 0.5207765258699044,
+  "majority_baseline_accuracy": 0.5121739130434783,
+  "majority_baseline_balanced_accuracy": 0.5,
+  "test_beats_baseline": true,
+  "probability_brier_score": 0.24989323600979207,
+  "brier_score_note": "Lower is better; 0 is perfect and 0.25 is the reference score for constant 0.5 probabilities on a balanced binary target.",
+  "buy_threshold_for_diagnostics": 0.58,
+  "buy_threshold_precision": 0.5294117647058824,
+  "buy_threshold_recall": 0.0213903743315508,
+  "confusion_matrix": {
+    "true_negative": 948,
+    "false_positive": 819,
+    "false_negative": 833,
+    "true_positive": 850
+  },
+  "latest_candle_timestamp": 1796657700000,
+  "latest_close": 48030.19,
+  "next_candle_up_probability": 0.40174890171716315,
+  "model_signal": "SELL",
+  "signal_reason": "Experimental model probability crossed the SELL threshold.",
+  "evaluation_method": "Chronological 80/20 holdout; features use current/past candles only.",
+  "safety_note": "Experimental research output only. Model signal does not control paper trades or submit exchange orders. Holdout results are not proof of profitability; fees, slippage and regime changes are not fully modelled.",
+  "candle_fetch": {
+    "endpoint": "/api/v3/market/history-candles",
+    "requested_lookback_days": 60,
+    "interval": "5m",
+    "page_limit": 100,
+    "requests": [
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794036000000,
+        "newest_timestamp": 1794065700000,
+        "cursor_end_ms": 1794066000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794006000000,
+        "newest_timestamp": 1794035700000,
+        "cursor_end_ms": 1794036000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793976000000,
+        "newest_timestamp": 1794005700000,
+        "cursor_end_ms": 1794006000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793946000000,
+        "newest_timestamp": 1793975700000,
+        "cursor_end_ms": 1793976000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793916000000,
+        "newest_timestamp": 1793945700000,
+        "cursor_end_ms": 1793946000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793886000000,
+        "newest_timestamp": 1793915700000,
+        "cursor_end_ms": 1793916000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793856000000,
+        "newest_timestamp": 1793885700000,
+        "cursor_end_ms": 1793886000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793826000000,
+        "newest_timestamp": 1793855700000,
+        "cursor_end_ms": 1793856000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793796000000,
+        "newest_timestamp": 1793825700000,
+        "cursor_end_ms": 1793826000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793766000000,
+        "newest_timestamp": 1793795700000,
+        "cursor_end_ms": 1793796000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793736000000,
+        "newest_timestamp": 1793765700000,
+        "cursor_end_ms": 1793766000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793706000000,
+        "newest_timestamp": 1793735700000,
+        "cursor_end_ms": 1793736000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793676000000,
+        "newest_timestamp": 1793705700000,
+        "cursor_end_ms": 1793706000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793646000000,
+        "newest_timestamp": 1793675700000,
+        "cursor_end_ms": 1793676000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793616000000,
+        "newest_timestamp": 1793645700000,
+        "cursor_end_ms": 1793646000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793586000000,
+        "newest_timestamp": 1793615700000,
+        "cursor_end_ms": 1793616000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793556000000,
+        "newest_timestamp": 1793585700000,
+        "cursor_end_ms": 1793586000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793526000000,
+        "newest_timestamp": 1793555700000,
+        "cursor_end_ms": 1793556000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793496000000,
+        "newest_timestamp": 1793525700000,
+        "cursor_end_ms": 1793526000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793466000000,
+        "newest_timestamp": 1793495700000,
+        "cursor_end_ms": 1793496000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793436000000,
+        "newest_timestamp": 1793465700000,
+        "cursor_end_ms": 1793466000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793406000000,
+        "newest_timestamp": 1793435700000,
+        "cursor_end_ms": 1793436000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793376000000,
+        "newest_timestamp": 1793405700000,
+        "cursor_end_ms": 1793406000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793346000000,
+        "newest_timestamp": 1793375700000,
+        "cursor_end_ms": 1793376000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793316000000,
+        "newest_timestamp": 1793345700000,
+        "cursor_end_ms": 1793346000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793286000000,
+        "newest_timestamp": 1793315700000,
+        "cursor_end_ms": 1793316000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793256000000,
+        "newest_timestamp": 1793285700000,
+        "cursor_end_ms": 1793286000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793226000000,
+        "newest_timestamp": 1793255700000,
+        "cursor_end_ms": 1793256000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793196000000,
+        "newest_timestamp": 1793225700000,
+        "cursor_end_ms": 1793226000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793166000000,
+        "newest_timestamp": 1793195700000,
+        "cursor_end_ms": 1793196000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793136000000,
+        "newest_timestamp": 1793165700000,
+        "cursor_end_ms": 1793166000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793106000000,
+        "newest_timestamp": 1793135700000,
+        "cursor_end_ms": 1793136000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793076000000,
+        "newest_timestamp": 1793105700000,
+        "cursor_end_ms": 1793106000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793046000000,
+        "newest_timestamp": 1793075700000,
+        "cursor_end_ms": 1793076000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1793016000000,
+        "newest_timestamp": 1793045700000,
+        "cursor_end_ms": 1793046000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792986000000,
+        "newest_timestamp": 1793015700000,
+        "cursor_end_ms": 1793016000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792956000000,
+        "newest_timestamp": 1792985700000,
+        "cursor_end_ms": 1792986000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792926000000,
+        "newest_timestamp": 1792955700000,
+        "cursor_end_ms": 1792956000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792896000000,
+        "newest_timestamp": 1792925700000,
+        "cursor_end_ms": 1792926000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792866000000,
+        "newest_timestamp": 1792895700000,
+        "cursor_end_ms": 1792896000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792836000000,
+        "newest_timestamp": 1792865700000,
+        "cursor_end_ms": 1792866000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792806000000,
+        "newest_timestamp": 1792835700000,
+        "cursor_end_ms": 1792836000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792776000000,
+        "newest_timestamp": 1792805700000,
+        "cursor_end_ms": 1792806000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792746000000,
+        "newest_timestamp": 1792775700000,
+        "cursor_end_ms": 1792776000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792716000000,
+        "newest_timestamp": 1792745700000,
+        "cursor_end_ms": 1792746000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792686000000,
+        "newest_timestamp": 1792715700000,
+        "cursor_end_ms": 1792716000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792656000000,
+        "newest_timestamp": 1792685700000,
+        "cursor_end_ms": 1792686000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792626000000,
+        "newest_timestamp": 1792655700000,
+        "cursor_end_ms": 1792656000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792596000000,
+        "newest_timestamp": 1792625700000,
+        "cursor_end_ms": 1792626000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792566000000,
+        "newest_timestamp": 1792595700000,
+        "cursor_end_ms": 1792596000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792536000000,
+        "newest_timestamp": 1792565700000,
+        "cursor_end_ms": 1792566000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792506000000,
+        "newest_timestamp": 1792535700000,
+        "cursor_end_ms": 1792536000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792476000000,
+        "newest_timestamp": 1792505700000,
+        "cursor_end_ms": 1792506000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792446000000,
+        "newest_timestamp": 1792475700000,
+        "cursor_end_ms": 1792476000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792416000000,
+        "newest_timestamp": 1792445700000,
+        "cursor_end_ms": 1792446000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792386000000,
+        "newest_timestamp": 1792415700000,
+        "cursor_end_ms": 1792416000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792356000000,
+        "newest_timestamp": 1792385700000,
+        "cursor_end_ms": 1792386000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792326000000,
+        "newest_timestamp": 1792355700000,
+        "cursor_end_ms": 1792356000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792296000000,
+        "newest_timestamp": 1792325700000,
+        "cursor_end_ms": 1792326000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792266000000,
+        "newest_timestamp": 1792295700000,
+        "cursor_end_ms": 1792296000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792236000000,
+        "newest_timestamp": 1792265700000,
+        "cursor_end_ms": 1792266000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792206000000,
+        "newest_timestamp": 1792235700000,
+        "cursor_end_ms": 1792236000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792176000000,
+        "newest_timestamp": 1792205700000,
+        "cursor_end_ms": 1792206000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792146000000,
+        "newest_timestamp": 1792175700000,
+        "cursor_end_ms": 1792176000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792116000000,
+        "newest_timestamp": 1792145700000,
+        "cursor_end_ms": 1792146000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792086000000,
+        "newest_timestamp": 1792115700000,
+        "cursor_end_ms": 1792116000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792056000000,
+        "newest_timestamp": 1792085700000,
+        "cursor_end_ms": 1792086000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1792026000000,
+        "newest_timestamp": 1792055700000,
+        "cursor_end_ms": 1792056000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791996000000,
+        "newest_timestamp": 1792025700000,
+        "cursor_end_ms": 1792026000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791966000000,
+        "newest_timestamp": 1791995700000,
+        "cursor_end_ms": 1791996000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791936000000,
+        "newest_timestamp": 1791965700000,
+        "cursor_end_ms": 1791966000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791906000000,
+        "newest_timestamp": 1791935700000,
+        "cursor_end_ms": 1791936000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791876000000,
+        "newest_timestamp": 1791905700000,
+        "cursor_end_ms": 1791906000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791846000000,
+        "newest_timestamp": 1791875700000,
+        "cursor_end_ms": 1791876000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791816000000,
+        "newest_timestamp": 1791845700000,
+        "cursor_end_ms": 1791846000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791786000000,
+        "newest_timestamp": 1791815700000,
+        "cursor_end_ms": 1791816000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791756000000,
+        "newest_timestamp": 1791785700000,
+        "cursor_end_ms": 1791786000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791726000000,
+        "newest_timestamp": 1791755700000,
+        "cursor_end_ms": 1791756000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791696000000,
+        "newest_timestamp": 1791725700000,
+        "cursor_end_ms": 1791726000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791666000000,
+        "newest_timestamp": 1791695700000,
+        "cursor_end_ms": 1791696000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791636000000,
+        "newest_timestamp": 1791665700000,
+        "cursor_end_ms": 1791666000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791606000000,
+        "newest_timestamp": 1791635700000,
+        "cursor_end_ms": 1791636000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791576000000,
+        "newest_timestamp": 1791605700000,
+        "cursor_end_ms": 1791606000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791546000000,
+        "newest_timestamp": 1791575700000,
+        "cursor_end_ms": 1791576000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791516000000,
+        "newest_timestamp": 1791545700000,
+        "cursor_end_ms": 1791546000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1791486000000,
+        "newest_timestamp": 1791515700000,
+        "cursor_end_ms": 1791516000000
+      },
+      {
+        "rows_received": 40,
+        "new_rows": 40,
+        "oldest_timestamp": 1791474000000,
+        "newest_timestamp": 1791485700000,
+        "cursor_end_ms": 1791486000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796628000000,
+        "newest_timestamp": 1796657700000,
+        "cursor_end_ms": 1796658000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796598000000,
+        "newest_timestamp": 1796627700000,
+        "cursor_end_ms": 1796628000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796568000000,
+        "newest_timestamp": 1796597700000,
+        "cursor_end_ms": 1796598000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796538000000,
+        "newest_timestamp": 1796567700000,
+        "cursor_end_ms": 1796568000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796508000000,
+        "newest_timestamp": 1796537700000,
+        "cursor_end_ms": 1796538000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796478000000,
+        "newest_timestamp": 1796507700000,
+        "cursor_end_ms": 1796508000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796448000000,
+        "newest_timestamp": 1796477700000,
+        "cursor_end_ms": 1796478000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796418000000,
+        "newest_timestamp": 1796447700000,
+        "cursor_end_ms": 1796448000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796388000000,
+        "newest_timestamp": 1796417700000,
+        "cursor_end_ms": 1796418000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796358000000,
+        "newest_timestamp": 1796387700000,
+        "cursor_end_ms": 1796388000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796328000000,
+        "newest_timestamp": 1796357700000,
+        "cursor_end_ms": 1796358000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796298000000,
+        "newest_timestamp": 1796327700000,
+        "cursor_end_ms": 1796328000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796268000000,
+        "newest_timestamp": 1796297700000,
+        "cursor_end_ms": 1796298000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796238000000,
+        "newest_timestamp": 1796267700000,
+        "cursor_end_ms": 1796268000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796208000000,
+        "newest_timestamp": 1796237700000,
+        "cursor_end_ms": 1796238000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796178000000,
+        "newest_timestamp": 1796207700000,
+        "cursor_end_ms": 1796208000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796148000000,
+        "newest_timestamp": 1796177700000,
+        "cursor_end_ms": 1796178000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796118000000,
+        "newest_timestamp": 1796147700000,
+        "cursor_end_ms": 1796148000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796088000000,
+        "newest_timestamp": 1796117700000,
+        "cursor_end_ms": 1796118000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796058000000,
+        "newest_timestamp": 1796087700000,
+        "cursor_end_ms": 1796088000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1796028000000,
+        "newest_timestamp": 1796057700000,
+        "cursor_end_ms": 1796058000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795998000000,
+        "newest_timestamp": 1796027700000,
+        "cursor_end_ms": 1796028000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795968000000,
+        "newest_timestamp": 1795997700000,
+        "cursor_end_ms": 1795998000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795938000000,
+        "newest_timestamp": 1795967700000,
+        "cursor_end_ms": 1795968000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795908000000,
+        "newest_timestamp": 1795937700000,
+        "cursor_end_ms": 1795938000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795878000000,
+        "newest_timestamp": 1795907700000,
+        "cursor_end_ms": 1795908000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795848000000,
+        "newest_timestamp": 1795877700000,
+        "cursor_end_ms": 1795878000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795818000000,
+        "newest_timestamp": 1795847700000,
+        "cursor_end_ms": 1795848000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795788000000,
+        "newest_timestamp": 1795817700000,
+        "cursor_end_ms": 1795818000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795758000000,
+        "newest_timestamp": 1795787700000,
+        "cursor_end_ms": 1795788000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795728000000,
+        "newest_timestamp": 1795757700000,
+        "cursor_end_ms": 1795758000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795698000000,
+        "newest_timestamp": 1795727700000,
+        "cursor_end_ms": 1795728000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795668000000,
+        "newest_timestamp": 1795697700000,
+        "cursor_end_ms": 1795698000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795638000000,
+        "newest_timestamp": 1795667700000,
+        "cursor_end_ms": 1795668000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795608000000,
+        "newest_timestamp": 1795637700000,
+        "cursor_end_ms": 1795638000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795578000000,
+        "newest_timestamp": 1795607700000,
+        "cursor_end_ms": 1795608000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795548000000,
+        "newest_timestamp": 1795577700000,
+        "cursor_end_ms": 1795578000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795518000000,
+        "newest_timestamp": 1795547700000,
+        "cursor_end_ms": 1795548000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795488000000,
+        "newest_timestamp": 1795517700000,
+        "cursor_end_ms": 1795518000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795458000000,
+        "newest_timestamp": 1795487700000,
+        "cursor_end_ms": 1795488000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795428000000,
+        "newest_timestamp": 1795457700000,
+        "cursor_end_ms": 1795458000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795398000000,
+        "newest_timestamp": 1795427700000,
+        "cursor_end_ms": 1795428000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795368000000,
+        "newest_timestamp": 1795397700000,
+        "cursor_end_ms": 1795398000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795338000000,
+        "newest_timestamp": 1795367700000,
+        "cursor_end_ms": 1795368000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795308000000,
+        "newest_timestamp": 1795337700000,
+        "cursor_end_ms": 1795338000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795278000000,
+        "newest_timestamp": 1795307700000,
+        "cursor_end_ms": 1795308000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795248000000,
+        "newest_timestamp": 1795277700000,
+        "cursor_end_ms": 1795278000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795218000000,
+        "newest_timestamp": 1795247700000,
+        "cursor_end_ms": 1795248000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795188000000,
+        "newest_timestamp": 1795217700000,
+        "cursor_end_ms": 1795218000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795158000000,
+        "newest_timestamp": 1795187700000,
+        "cursor_end_ms": 1795188000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795128000000,
+        "newest_timestamp": 1795157700000,
+        "cursor_end_ms": 1795158000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795098000000,
+        "newest_timestamp": 1795127700000,
+        "cursor_end_ms": 1795128000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795068000000,
+        "newest_timestamp": 1795097700000,
+        "cursor_end_ms": 1795098000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795038000000,
+        "newest_timestamp": 1795067700000,
+        "cursor_end_ms": 1795068000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1795008000000,
+        "newest_timestamp": 1795037700000,
+        "cursor_end_ms": 1795038000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794978000000,
+        "newest_timestamp": 1795007700000,
+        "cursor_end_ms": 1795008000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794948000000,
+        "newest_timestamp": 1794977700000,
+        "cursor_end_ms": 1794978000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794918000000,
+        "newest_timestamp": 1794947700000,
+        "cursor_end_ms": 1794948000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794888000000,
+        "newest_timestamp": 1794917700000,
+        "cursor_end_ms": 1794918000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794858000000,
+        "newest_timestamp": 1794887700000,
+        "cursor_end_ms": 1794888000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794828000000,
+        "newest_timestamp": 1794857700000,
+        "cursor_end_ms": 1794858000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794798000000,
+        "newest_timestamp": 1794827700000,
+        "cursor_end_ms": 1794828000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794768000000,
+        "newest_timestamp": 1794797700000,
+        "cursor_end_ms": 1794798000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794738000000,
+        "newest_timestamp": 1794767700000,
+        "cursor_end_ms": 1794768000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794708000000,
+        "newest_timestamp": 1794737700000,
+        "cursor_end_ms": 1794738000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794678000000,
+        "newest_timestamp": 1794707700000,
+        "cursor_end_ms": 1794708000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794648000000,
+        "newest_timestamp": 1794677700000,
+        "cursor_end_ms": 1794678000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794618000000,
+        "newest_timestamp": 1794647700000,
+        "cursor_end_ms": 1794648000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794588000000,
+        "newest_timestamp": 1794617700000,
+        "cursor_end_ms": 1794618000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794558000000,
+        "newest_timestamp": 1794587700000,
+        "cursor_end_ms": 1794588000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794528000000,
+        "newest_timestamp": 1794557700000,
+        "cursor_end_ms": 1794558000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794498000000,
+        "newest_timestamp": 1794527700000,
+        "cursor_end_ms": 1794528000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794468000000,
+        "newest_timestamp": 1794497700000,
+        "cursor_end_ms": 1794498000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794438000000,
+        "newest_timestamp": 1794467700000,
+        "cursor_end_ms": 1794468000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794408000000,
+        "newest_timestamp": 1794437700000,
+        "cursor_end_ms": 1794438000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794378000000,
+        "newest_timestamp": 1794407700000,
+        "cursor_end_ms": 1794408000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794348000000,
+        "newest_timestamp": 1794377700000,
+        "cursor_end_ms": 1794378000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794318000000,
+        "newest_timestamp": 1794347700000,
+        "cursor_end_ms": 1794348000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794288000000,
+        "newest_timestamp": 1794317700000,
+        "cursor_end_ms": 1794318000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794258000000,
+        "newest_timestamp": 1794287700000,
+        "cursor_end_ms": 1794288000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794228000000,
+        "newest_timestamp": 1794257700000,
+        "cursor_end_ms": 1794258000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794198000000,
+        "newest_timestamp": 1794227700000,
+        "cursor_end_ms": 1794228000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794168000000,
+        "newest_timestamp": 1794197700000,
+        "cursor_end_ms": 1794198000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794138000000,
+        "newest_timestamp": 1794167700000,
+        "cursor_end_ms": 1794168000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794108000000,
+        "newest_timestamp": 1794137700000,
+        "cursor_end_ms": 1794138000000
+      },
+      {
+        "rows_received": 100,
+        "new_rows": 100,
+        "oldest_timestamp": 1794078000000,
+        "newest_timestamp": 1794107700000,
+        "cursor_end_ms": 1794108000000
+      },
+      {
+        "rows_received": 40,
+        "new_rows": 40,
+        "oldest_timestamp": 1794066000000,
+        "newest_timestamp": 1794077700000,
+        "cursor_end_ms": 1794078000000
+      }
+    ],
+    "gap_count": 0,
+    "missing_interval_count": 0,
+    "gap_examples": [],
+    "total_rows": 17280,
+    "request_count": 174,
+    "oldest_timestamp": 1791474000000,
+    "newest_timestamp": 1796657700000
+  },
+  "created_at_utc": "2026-12-07T15:45:44.398810+00:00"
+}
