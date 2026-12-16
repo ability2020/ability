@@ -1,0 +1,20 @@
+{
+  "observed_at_utc": "2026-12-16T22:41:52.565920+00:00",
+  "workflow_started_at_utc": "2026-12-16T22:40:30+00:00",
+  "observation_definition": "Cadence uses GitHub Actions workflow start time; candle freshness uses the time this diagnostic script executed.",
+  "expected_interval_seconds": 900,
+  "seconds_since_previous_workflow_start": null,
+  "cadence_status": "FIRST_OBSERVATION",
+  "estimated_missed_intervals": null,
+  "cadence_warning": "No previous workflow-start timestamp is available; missed intervals cannot be estimated.",
+  "latest_closed_candle_timestamp_ms": null,
+  "latest_closed_candle_age_seconds": null,
+  "closed_candle_count": null,
+  "signal_record_available": false,
+  "github_run_id": "49923277503",
+  "github_run_number": "473",
+  "github_event_name": "schedule",
+  "workflow_schedule": "7,22,37,52 * * * *",
+  "state_restored": false,
+  "note": "Paper monitoring only. Workflow-start gaps are evidence of run cadence, not proof of the scheduler's internal delivery behavior or exchange execution."
+}
